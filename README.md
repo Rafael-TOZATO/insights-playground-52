@@ -5,17 +5,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge&logo=githubactions&logoColor=white" alt="Status: Ativo">
   <img src="https://img.shields.io/badge/Lovable-Vibe%20Coding-purple?style=for-the-badge&logo=rocket&logoColor=white" alt="Lovable: Vibe Coding">
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
 </p>
 
 # Insights Playground | Atlas Dashboard de Vendas
-
-> **Rafael Ornelas Tozato**  
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwind-css&logoColor=white)
 
 ## 🚀 Sobre o Projeto
 
@@ -47,9 +42,10 @@ Se preferir rodar o projeto em sua máquina local, certifique-se de ter o [Node.
 
 * **Live App:** [https://aurora-bi-dio.lovable.app](https://aurora-bi-dio.lovable.app)
 
-**Rafael Ornelas Tozato**
-
-Engenharia Química | Garantia da Qualidade | Governança 4.0
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
